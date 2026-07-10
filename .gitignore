@@ -1,0 +1,22 @@
+# Data pribadi -- JANGAN pernah commit ini. memory.json bisa berisi apa pun
+# yang pernah kamu ketik ke agennya, dan sensor_ground_truth.log adalah
+# ground truth yang seharusnya cuma kamu yang lihat.
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
